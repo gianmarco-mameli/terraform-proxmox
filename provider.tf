@@ -7,12 +7,12 @@ terraform {
     proxmox = {
       // https://github.com/bpg/terraform-provider-proxmox/releases
       source  = "bpg/proxmox"
-      version = "0.123.1"
+      version = "0.125.1"
     }
     onepassword = {
       // https://github.com/1Password/terraform-provider-onepassword/releases
       source  = "1Password/onepassword"
-      version = "3.4.1"
+      version = "3.5.0"
     }
   }
 }
